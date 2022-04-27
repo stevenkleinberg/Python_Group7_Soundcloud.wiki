@@ -1,6 +1,6 @@
 # Welcome to the Python G7 Soundcloud Project wiki!
 
-[Project Name] is a clone of SoundCloud, [short intro of website]
+[Project Name] is a clone of SoundCloud, a place to share music and listen to music uploaded by others.
 
 ## [Feature List](https://github.com/stevenkleinberg/Python_Group7_Soundcloud/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
