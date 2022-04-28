@@ -56,7 +56,7 @@
 | songId   | integer   | indexed, foreign key           |
 
 * `userId` references `Users` table
-* `songId` references `Song` table
+* `songId` references `Songs` table
 
 ## `Playlists`
 
@@ -81,6 +81,18 @@
 | songId   | integer   | indexed, foreign key           |
 | playlistId  | integer   | not null, indexed, foreign key |
 
-* `songId` references `Song` table
+* `songId` references `Songs` table
+* `playlistId` references `Playlists` table
+
+
+## `SongsLikes`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| userId        | integer   | not null, indexed, foreign key |
+| playlistId   | integer   | indexed, foreign key           |
+
+* `userId` references `Users` table
 * `playlistId` references `Playlists` table
 
