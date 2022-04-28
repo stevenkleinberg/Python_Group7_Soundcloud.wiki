@@ -22,7 +22,7 @@ Soundcloud is a place to share music and listen to music uploaded by others
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like uploading and liking posts).
+* Users can't use certain features without logging in (like uploading and liking songs or playlists).
 * Logged in users are directed to their home page which displays their recent uploads.
 * Logged out users are directed to a page displaying several recent songs uploaded.
 
@@ -56,9 +56,9 @@ Soundcloud is a place to share music and listen to music uploaded by others
 
 
 
-* Logged in users can like songs and comments.
-* Logged in users can remove their own likes from songs and comments.
-* All users can see how many users have liked a song or comment.
+* Logged in users can like songs and playlists.
+* Logged in users can remove their own likes from songs and playlists.
+* All users can see how many users have liked a song or playlist.
 
 
 ## 6. Playlists
