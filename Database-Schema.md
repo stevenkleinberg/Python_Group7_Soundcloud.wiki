@@ -2,7 +2,7 @@
 
 # **Database Schema**
 
-## `users`
+## `Users`
 
 | column name    | data type | details                   |
 |----------------|-----------|---------------------------|
@@ -15,41 +15,72 @@
 | createdAt      | datetime  | not null                  |
 | updatedAt      | datetime  | not null                  |
 
-## `songs`
+## `Songs`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id | integer   | not null, primary key |
-| title | string    | not null              |
-| userId      | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| id | integer | not null, primary key |
+| title | string | not null |
+| audioUrl | string | not null |
+| userId | integer | not null, foreign key |
+| description | string |  |
+| imageUrl | string |  |
+| createdAt  | datetime  | not null              |
+| updatedAt  | datetime  | not null              |
 
-* `userId` references `users` table
+* `userId` references `Users` table
 
-## `fauxcomments`
+## `Comments`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | content       | string    | not null              |
 | userId        | integer   | not null, foreign key |
-| fauxCommentId | integer   | not null, foreign key |
-| created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
+| songId | integer   | not null, foreign key |
+| commentId | integer   | not null, foreign key |
+| songTimestamp | datetime  |  |
+| createdAt    | datetime  | not null              |
+| updatedAt    | datetime  | not null              |
 
-* `userId` references `users` table
-* `fauxCommentId` references `fauxcomments` table
+* `userId` references `Users` table
+* `songId` references `Songs` table
+* `commentId` references `Comments` table
 
-## `fauxlikes`
+## `SongsLikes`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | userId        | integer   | not null, indexed, foreign key |
-| fauxTweetId   | integer   | indexed, foreign key           |
-| fauxCommentId | integer   | indexed, foreign key           |
+| songId   | integer   | indexed, foreign key           |
 
-* `userId` references `users` table
-* `fauxTweetId` references `fauxtweets` table
-* `fauxCommentId` references `fauxcomments` table
+* `userId` references `Users` table
+* `songId` references `Song` table
+
+## `Playlists`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| name | string    | not null              |
+| userId        | integer   | not null, foreign key |
+| imageUrl | string |   |
+| description | string    |   |
+| createdAt    | datetime  | not null              |
+| updatedAt    | datetime  | not null              |
+
+* `userId` references `Users` table
+
+
+## `SongsPlaylists`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| songId   | integer   | indexed, foreign key           |
+| playlistId  | integer   | not null, indexed, foreign key |
+
+* `songId` references `Song` table
+* `playlistId` references `Playlists` table
+
