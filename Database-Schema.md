@@ -1,4 +1,6 @@
-![SoundCloud DB Diagram](https://user-images.githubusercontent.com/95706331/165646243-8241c2ee-577f-468c-b336-5812c9d27737.png)
+
+![SoundCloud DB Diagram](https://user-images.githubusercontent.com/95706331/165827183-a8a6cf1a-d114-4efa-b8d5-8d8e66014f23.png)
+
 
 # **Database Schema**
 
