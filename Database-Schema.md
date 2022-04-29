@@ -1,5 +1,6 @@
 
-![SoundCloud DB Diagram](https://user-images.githubusercontent.com/95706331/165827183-a8a6cf1a-d114-4efa-b8d5-8d8e66014f23.png)
+![SoundCloud DB Diagram](https://user-images.githubusercontent.com/95706331/165986607-7af3acc4-714a-45dc-bced-27857fcb1f1f.png)
+
 
 
 # **Database Schema**
@@ -65,8 +66,9 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| name | string    | not null              |
+| name | string | not null              |
 | userId        | integer   | not null, foreign key |
+| songsOrder | string | not null |
 | imageUrl | string |   |
 | description | string    |   |
 | createdAt    | datetime  | not null              |
