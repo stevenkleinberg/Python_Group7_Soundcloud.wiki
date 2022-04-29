@@ -48,7 +48,7 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
     * While on any page of the site:
-        * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+        * I can log out of my account and be redirected to a page displaying a sample of songs.
             * So that I can easily log out to keep my information secure.
 
 
@@ -59,7 +59,7 @@
 
 
 
-* As a logged in user, I want to be able to add new songs via songURL.
+* As a logged in user, I want to be able to add new songs via song URL.
     * When I'm on the /new-song  page:
         * I can name and upload  a new song.
             * So that I can share my music  with  the world.
