@@ -60,9 +60,9 @@
 
 
 * As a logged in user, I want to be able to add new songs via song URL.
-    * When I'm on the /new-song  page:
-        * I can name and upload  a new song.
-            * So that I can share my music  with  the world.
+    * When I'm on the /new-song page:
+        * I can name and upload a new song.
+            * So that I can share my music with the world.
 
 
 ### Viewing Songs
@@ -72,14 +72,14 @@
 * As a logged in or logged out user, I want to be able to view a selection of the most popular songs.
     * When I'm on the / page:
         * I can view and listen to the ten most liked posted songs.
-            * So that i can hear what's popular
-    * When i'm on the /songs page:
+            * So that I can hear what's popular
+    * When I'm on the /songs page:
         * I can view and listen to all of the newest songs posted
-            * So that i can find the newest artists
-* As a logged in user, I want to be able to view a specific song  and its associated Comments and Likes.
+            * So that I can find the newest artists
+* As a logged in user, I want to be able to view a specific song and its associated comments and likes.
     * When I'm on the /songs/:id page:
-        * I can play and listen to the song, as well as the associated comments and likes..
-            * So that I can see more about the specific song
+        * I can play and listen to the song, as well as its associated comments and likes.
+            * So that I can see more information about the specific song
 * As a logged in user I want to be able to continue listening to the song I'm playing as I navigate the site.
 
 
@@ -87,18 +87,18 @@
 
 
 
-* As a logged in user, I want to be able to edit my songs by clicking an Edit button associated with the song  anywhere that song appears.
-    * When I'm on the /,  /songs, /songs/:id, or /users/:id/songs  pages:
-        * I can click "Edit" to make permanent changes to the song  I have posted.
-            * So that I can rename or change the credits of the song.
+* As a logged in user, I want to be able to edit my songs by clicking an Edit button associated with the song anywhere that song appears.
+    * When I'm on the /,  /songs, /songs/:id, or /users/:id/songs pages:
+        * I can click "Edit" to make changes to the song I have posted.
+            * So that I can rename or change the artwork of the song.
 
 
 ### Deleting Songs
 
 
 
-* As a logged in user, I want to be able to delete my songs by clicking a Delete button associated with the song  anywhere that song  appears.
-    * When I'm on the /songs, /songs/:id, or /users/:id/songss pages:
+* As a logged in user, I want to be able to delete my songs by clicking a Delete button associated with the song anywhere that song appears.
+    * When I'm on the /songs, /songs/:id, or /users/:id/songs pages:
         * I can click "Delete" to permanently delete a song I have posted.
             * So that if no one likes my music I can take it down.
 
@@ -110,19 +110,19 @@
 
 
 
-* As a logged in user, I want to be able to comment on  songs.
-    * When I'm on the /songs/:id  page:
+* As a logged in user, I want to be able to comment on songs.
+    * When I'm on the /songs/:id page:
         * I can comment on a song.
-            * So that I can share my thoughts on music  with  the world.
+            * So that I can share my thoughts on music with the world.
 
 
 ### Viewing comments
 
 
 
-* As a logged in user, I want to be able to view a specific song  and its associated Comments and Likes.
+* As a logged in user, I want to be able to view a specific song and its associated Comments and Likes.
     * When I'm on the /songs/:id page:
-        * I can play and listen to the song, as well as the associated comments and likes..
+        * I can play and listen to the song, as well as its associated comments and likes.
             * So that I can see more about the specific song
 
 
@@ -131,19 +131,19 @@
 
 
 * As a logged in user, I want to be able to edit my comments  by clicking an Edit button associated with the comment on the song page.
-    * When I'm on the  /songs/:id  pages:
-        * I can click "Edit" to make permanent changes to the comment  I have posted.
-            * So that I can change what i said.
+    * When I'm on the /songs/:id pages:
+        * I can click "Edit" to make permanent changes to the comment I have posted.
+            * So that I can change what I said.
 
 
 ### Deleting comments
 
 
 
-* As a logged in user, I want to be able to delete my comments  by clicking an delete button associated with the comment on the song page.
-    * When I'm on the  /songs/:id pages:
-        * I can click "delete" to remove  the comment  I have posted.
-            * So that I can remove what i said
+* As a logged in user, I want to be able to delete my comments by clicking an delete button associated with the comment on the song page.
+    * When I'm on the /songs/:id pages:
+        * I can click "delete" to remove the comment I have posted.
+            * So that I can remove what I said.
 
 **Likes**
 
@@ -152,9 +152,9 @@
 
 
 
-* As a logged in user, I want to be able to like  songs.
-    * When I'm on the /,  /songs, /songs/:id, or /users/:id/songs  pages:
-        * I can click "like " to like  the song..
+* As a logged in user, I want to be able to like songs.
+    * When I'm on the /, /songs, /songs/:id, or /users/:id/songs pages:
+        * I can click "Like" to like the song.
             * So that I can show the creator it is good, and save it for later.
 
 
@@ -162,22 +162,22 @@
 
 
 
-* As a logged in user, I want to be able to view a specific song  and its associated Likes.
-    * When I'm on the /,  /songs, /songs/:id, or /users/:id/songs  pages:
-        * Any display of a song will show the songs number of likes, and display weather i have already liked it
+* As a logged in user, I want to be able to view a specific song and its associated Likes.
+    * When I'm on the /, /songs, /songs/:id, or /users/:id/songs pages:
+        * Any display of a song will show the songs number of likes, and display whether I have already liked it
             * So that I can see what's good.
-    * When i'm on my personal /users/:id page
+    * When I'm on my personal /users/:id page
         * I can view all of the songs that I have liked. 
             * So that I can keep track of what I like.
 
 
-### Updating/Deleting  Likes 
+### Updating/Deleting Likes 
 
 
 
 * As a logged in user, I want to be able to unlike a song or playlists by clicking the like  button associated with the song.
-    * When I'm on the /,  /songs, /songs/:id, or /users/:id/songs  pages:
-        * Any display of a song will display weather i have already liked it, and if i click like again it will remove my like
+    * When I'm on the /, /songs, /songs/:id, or /users/:id/songs pages:
+        * Any display of a song will display whether I have already liked it, and if I click like again it will remove my like
             * So that I can change my mind.
 
 
@@ -198,7 +198,7 @@
 
 
 
-* As a logged in user, I want to be able to view my  playlist.
+* As a logged in user, I want to be able to view my playlist.
     * When I'm on the playlist page:
         * I can view all playlists from the playlist page.
             * I can see how many songs are in my playlist.
@@ -209,7 +209,7 @@
 
 
 * As a logged in user, I want to be able to update my playlists.
-    * When I'm on the /playlists/:playlistId page:
+    * When I'm on the /playlists/:id page:
         * I can update the name of an individual playlist
             * So that I can be more specific.
 
@@ -219,7 +219,7 @@
 
 
 * As a logged in user, I want to be able to delete my playlists.
-    * When I'm on the /playlists/:playlistId page:
+    * When I'm on the /playlists/:id page:
         * I can delete an individual playlist.
             * Deleting my playlists would not delete the songs within the playlists.
 
@@ -236,5 +236,5 @@ Update User Page
 
 
 
-* As a logged in user I want to be able to edit my username and banner image/avatar image if i ever choose to do so
-    * I can edit each of them individually 
+* As a logged in user I want to be able to edit my username and banner image/avatar image if I ever choose to do so.
+    * I can edit each of them individually.
