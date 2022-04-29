@@ -41,14 +41,12 @@
 | content       | string    | not null              |
 | userId        | integer   | not null, foreign key |
 | songId | integer   | not null, foreign key |
-| commentId | integer   | not null, foreign key |
 | songTimestamp | datetime  |  |
 | createdAt    | datetime  | not null              |
 | updatedAt    | datetime  | not null              |
 
 * `userId` references `Users` table
 * `songId` references `Songs` table
-* `commentId` references `Comments` table
 
 ## `SongsLikes`
 
