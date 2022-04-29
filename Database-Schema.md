@@ -1,6 +1,5 @@
 
-![SoundCloud DB Diagram](https://user-images.githubusercontent.com/95706331/165986607-7af3acc4-714a-45dc-bced-27857fcb1f1f.png)
-
+![SoundCloud DB Diagram](https://user-images.githubusercontent.com/95706331/166081741-eedaaadc-cf76-4979-a834-19b76ccda238.png)
 
 
 # **Database Schema**
@@ -12,11 +11,24 @@
 | id             | integer   | not null, primary key     |
 | email          | string    | not null, indexed, unique |
 | hashedPassword | string    | not null,                 |
+| createdAt      | datetime  | not null                  |
+| updatedAt      | datetime  | not null                  |
+
+
+## `UserDetails`
+
+| column name    | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| userId | integer | not null |
 | displayName    | string    | not null,                 |
 | avatarUrl      | string    |                           |
 | bannerUrl      | string    |                           |
 | createdAt      | datetime  | not null                  |
 | updatedAt      | datetime  | not null                  |
+
+* `userId` references `Users` table
+
 
 ## `Songs`
 
