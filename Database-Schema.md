@@ -85,7 +85,7 @@
 * `user_id` references `users` table
 
 
-## `songsPlaylists`
+## `PlaylistSongs`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
