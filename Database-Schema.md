@@ -4,109 +4,107 @@
 
 # **Database Schema**
 
-## `Users`
+## `users`
 
 | column name    | data type | details                   |
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
 | email          | string    | not null, indexed, unique |
-| hashedPassword | string    | not null,                 |
-| createdAt      | datetime  | not null                  |
-| updatedAt      | datetime  | not null                  |
+| hashed_password | string    | not null |
 
 
-## `UserDetails`
+## `userDetails`
 
 | column name    | data type | details                   |
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
-| userId | integer | not null |
-| displayName    | string    | not null,                 |
-| avatarUrl      | string    |                           |
-| bannerUrl      | string    |                           |
-| createdAt      | datetime  | not null                  |
-| updatedAt      | datetime  | not null                  |
+| user_id | integer | not null |
+| display_name    | string    | not null,                 |
+| avatar_url      | string    |                           |
+| banner_url      | string    |                           |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 
-* `userId` references `Users` table
+* `user_id` references `users` table
 
 
-## `Songs`
+## `songs`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id | integer | not null, primary key |
 | title | string | not null |
-| audioUrl | string | not null |
-| userId | integer | not null, foreign key |
+| audio_url | string | not null |
+| user_id | integer | not null, foreign key |
 | description | string |  |
-| imageUrl | string |  |
-| createdAt  | datetime  | not null              |
-| updatedAt  | datetime  | not null              |
+| image_url | string |  |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
-* `userId` references `Users` table
+* `user_id` references `users` table
 
-## `Comments`
+## `comments`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | content       | string    | not null              |
-| userId        | integer   | not null, foreign key |
-| songId | integer   | not null, foreign key |
+| user_id        | integer   | not null, foreign key |
+| song_id | integer   | not null, foreign key |
 | songTimestamp | datetime  |  |
-| createdAt    | datetime  | not null              |
-| updatedAt    | datetime  | not null              |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
-* `userId` references `Users` table
-* `songId` references `Songs` table
+* `user_id` references `users` table
+* `song_id` references `songs` table
 
-## `SongsLikes`
+## `songsLikes`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| userId        | integer   | not null, indexed, foreign key |
-| songId   | integer   | indexed, foreign key           |
+| user_id        | integer   | not null, indexed, foreign key |
+| song_id   | integer   | indexed, foreign key           |
 
-* `userId` references `Users` table
-* `songId` references `Songs` table
+* `user_id` references `users` table
+* `song_id` references `songs` table
 
-## `Playlists`
+## `playlists`
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | name | string | not null              |
-| userId        | integer   | not null, foreign key |
+| user_id        | integer   | not null, foreign key |
 | songsOrder | string | not null |
-| imageUrl | string |   |
+| image_url | string |   |
 | description | string    |   |
-| createdAt    | datetime  | not null              |
-| updatedAt    | datetime  | not null              |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
 
-* `userId` references `Users` table
-
-
-## `SongsPlaylists`
-
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| songId   | integer   | indexed, foreign key           |
-| playlistId  | integer   | not null, indexed, foreign key |
-
-* `songId` references `Songs` table
-* `playlistId` references `Playlists` table
+* `user_id` references `users` table
 
 
-## `PlaylistLikes`
+## `songsPlaylists`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| userId        | integer   | not null, indexed, foreign key |
-| playlistId   | integer   | indexed, foreign key           |
+| song_id   | integer   | indexed, foreign key           |
+| playlist_id  | integer   | not null, indexed, foreign key |
 
-* `userId` references `Users` table
-* `playlistId` references `Playlists` table
+* `song_id` references `songs` table
+* `playlist_id` references `playlists` table
+
+
+## `playlistLikes`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| user_id        | integer   | not null, indexed, foreign key |
+| playlist_id   | integer   | indexed, foreign key           |
+
+* `user_id` references `users` table
+* `playlist_id` references `playlists` table
 
