@@ -51,7 +51,7 @@
 | content       | string    | not null              |
 | user_id        | integer   | not null, foreign key |
 | song_id | integer   | not null, foreign key |
-| songTimestamp | datetime  |  |
+| song_timestamp | datetime  |  |
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
 
@@ -76,7 +76,7 @@
 | id            | integer   | not null, primary key |
 | name | string | not null              |
 | user_id        | integer   | not null, foreign key |
-| songsOrder | string | not null |
+| songs_order | string | not null |
 | image_url | string |   |
 | description | string    |   |
 | created_at    | datetime  | not null              |
