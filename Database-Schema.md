@@ -99,7 +99,7 @@
 * `playlistId` references `Playlists` table
 
 
-## `SongsLikes`
+## `PlaylistLikes`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
